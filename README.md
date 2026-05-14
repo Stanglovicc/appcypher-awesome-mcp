@@ -358,6 +358,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://probe.dev/favicon.ico" height="14"/> [Probe.dev](https://mcp.probe.dev) - Professional media analysis and validation MCP server with FFprobe, MediaInfo, and comprehensive reporting capabilities
 - <img src="https://cdn.simpleicons.org/apple/7ED957" height="14"/> [OpenNutrition](https://github.com/deadletterq/mcp-opennutrition) - Search 300,000+ foods, nutrition facts, and barcodes from the OpenNutrition database
 - <img src="https://congressmcp.lawgiver.ai/favicon.svg" height="14"/> [Congress](https://github.com/amurshak/congressMCP) - Query and reeason about legislative data from Congress.gov
+- <img src="https://meetanlora.com/favicon.svg" height="14"/> [Anlora](https://github.com/Stanglovicc/anlora-mcp) - Operational economics of OnlyFans creator agencies — chatter cost models, TCO benchmarks by scale, autonomous-vs-assisted-AI threshold, and competitor landscape data. Backed by [Zenodo DOI 10.5281/zenodo.20187816](https://doi.org/10.5281/zenodo.20187816). Read-only, no PII, cryptographically signed claims at `did:web:meetanlora.com`.
 
 <br />
 
